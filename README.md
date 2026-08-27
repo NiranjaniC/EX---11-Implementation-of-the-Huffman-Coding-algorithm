@@ -17,6 +17,10 @@ To implement Huffman coding to compress the data using Python.
 ### Step6: Print the characters and their Huffman codes
  
 ## Program:
+```
+Developed By : Niranjani.C
+Registration Number: 212223220069
+```
 
 ```
 # Step 1: Get the input string
